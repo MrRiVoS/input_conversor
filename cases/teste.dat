@@ -1,0 +1,45 @@
+**						  **
+**           Simulação do input do UTCOMP         **
+**    Caso de injeção de gás com 6 componentes    **
+**						  **
+**------------------------------------------------**
+
+
+**------------------------------------------------**
+**          Dados de saída do simulador           **
+**------------------------------------------------**
+
+*RESULTS     *SIMULATOR *GEM
+*FILENAMES   *OUTPUT *SRFOUT *MAINRESULTSOUT
+*TITLE1      'UTCOMP input'
+*TITLE2      '6 Componentes'
+*INUNIT      *FIELD
+
+*WSRF    *GRID 6
+*WSRF    *WELL 6
+*OUTSRF  *GRID *SO *SG *SW *PRES *VISO *VISG *DENO *DENG *KRO *KRG
+*OUTSRF  *WELL 
+*OUTPRN  *GRID *SO *SG *SW *PRES *VISO *VISG *DENO *DENG *KRO *KRG
+*OUTPRN  *WELL *BRIEF
+*DIM   *MDALP  2000000
+*DIM   *MDLU    200000
+*DIM   *MDDD     40000
+*DIM   *MDV       7000
+
+
+**------------------------------------------------**
+**              Dados de reservatório             **
+**------------------------------------------------**
+
+*GRID   *CART 10 10 1
+*DI     *CON  56.0
+*DJ     *CON  *EQUALSI
+*DK     *CON  100
+*KDIR   *DOWN
+*DEPTH  *CENTRE  1 1 1  0
+*POR    *CON  0.35
+*PERMI  *CON  10
+*PERMJ  *CON  10
+*PERMK  *CON  10
+*CPOR   1.0e-6
+*PRPOR  1500.0
