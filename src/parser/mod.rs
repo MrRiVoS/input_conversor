@@ -1,3 +1,3 @@
-pub mod parser;
+pub mod input;
 
-pub use parser::parse_input_text;
+pub use input::parse_input_text;
