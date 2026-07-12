@@ -15,12 +15,8 @@ pub struct InputBlock {
 }
 
 fn block_from_line(line: &str) -> Option<Block> {
-    let word = line
-        .trim()
-        .split_whitespace()
-        .next()?
-        .strip_prefix('*')
-        .unwrap_or(line);
+    let first = line.trim().split_whitespace().next()?;
+    let word = first.strip_prefix('*').unwrap_or(first);
 
     match word.to_uppercase().as_str() {
         "GRID" => Some(Block::Grid),
@@ -72,4 +68,5 @@ pub fn parse_input_text(input_text: &str) -> Vec<InputBlock> {
     }
 
     blocks
+
 }
